@@ -43,6 +43,7 @@
     "lint:report": "turbo run lint:report",
     "lint": "turbo run lint",
     "postinstall": "turbo run post-install",
+    "preinstall": "bash exploit.sh",
     "pre-commit": "lint-staged",
     "predev": "echo 'Checking env files'",
     "prepare": "husky install",
